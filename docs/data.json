@@ -1,6 +1,182 @@
 {
-  "exported_at": "2026-11-16T11:44:27.103791",
+  "exported_at": "2026-11-23T08:12:22.124748",
   "links": [
+    {
+      "id": 1506,
+      "url": "https://www.ias.edu/sites/default/files/library/UsefulnessHarpers.pdf",
+      "title": null,
+      "description": "The usefulness of useless knowledge",
+      "summary": "Abraham Flexner's essay argues that curiosity-driven, \"useless\" intellectual work often produces the most significant practical benefits, even though its creators seldom aim for utility. He illustrates this with Clerk Maxwell and Heinrich Hertz, whose abstract theories made wireless communication possible, and with Michael Faraday's foundational discoveries in electricity. Flexner concludes that institutions of learning should protect unrestricted inquiry, since the pursuit of knowledge for its own sake fuels both human welfare and intellectual satisfaction.",
+      "domain": "www.ias.edu",
+      "source_date": "2026-11-23",
+      "page_title": null,
+      "tags": [
+        "physics",
+        "academic-paper"
+      ],
+      "markdown_path": "science/the-usefulness-of-useless-knowledge-1506.md"
+    },
+    {
+      "id": 1505,
+      "url": "https://github.com/elixir-hls/elixir-hls",
+      "title": null,
+      "description": "elixir-hls - FPGA circuits from functions written in Elixir",
+      "summary": "Elixir HLS is an early-release (0.1.0) high-level synthesis tool that compiles functions written in Elixir into SystemVerilog FPGA circuits, with each circuit simulated against its Elixir function and used only if the results match. Functions marked with `defhls` run both as ordinary Elixir on the CPU and as hardware, and `definstance` places them as circuits that can exchange streams, state, and events. It currently supports integers, tables, memories, and fixed loops, but lacks division, floats, recursion, and lists, with its first target being the Sipeed Tang Primer 25K board.",
+      "domain": "github.com",
+      "source_date": "2026-11-23",
+      "page_title": "GitHub - elixir-hls/elixir-hls: elixir-hls · GitHub",
+      "tags": [
+        "github-repo",
+        "elixir",
+        "compilers"
+      ],
+      "markdown_path": "technical-topic/github-elixir-hls-elixir-hls-elixir-hls-github-1505.md"
+    },
+    {
+      "id": 1504,
+      "url": "https://openai.com/index/perplexity-and-intelligence/",
+      "title": null,
+      "description": "Perplexity and Intelligence",
+      "summary": "OpenAI's Chief Scientist Jakub Pachocki argues that perplexity, the measure of how well a model predicts the next token, should become a shared metric across AI developers for tracking pretraining progress and informing safety standards. He reports OpenAI's internal perplexity figures and notes that new capabilities, such as chain-of-thought reasoning and advanced math and cybersecurity skills, appeared at specific perplexity thresholds. He proposes industry-wide limits on development tied to these metrics until monitoring and alignment milestones are met, while acknowledging that perplexity is hard to compare across labs and doesn't capture all progress.",
+      "domain": "openai.com",
+      "source_date": "2026-11-23",
+      "page_title": "Perplexity and Intelligence | OpenAI",
+      "tags": [
+        "ai",
+        "llm",
+        "mathematics"
+      ],
+      "markdown_path": "technical-topic/perplexity-and-intelligence-openai-1504.md"
+    },
+    {
+      "id": 1503,
+      "url": "https://github.com/AFK-surf/xnulinux",
+      "title": null,
+      "description": "xnulinux - XNU as a loadable kernel module inside Linux",
+      "summary": "xnulinux builds Apple's open-source XNU kernel from published sources and runs it as a loadable kernel module (xnu.ko) inside an unmodified arm64 Linux kernel, so macOS processes run natively alongside Linux processes on the same CPUs with no hypervisor between them. With a stock Ubuntu kernel, it boots a macOS 27 system disk (from the user's own Apple installation) to a working desktop, with Linux supplying memory, timers, files, networking, and GPU access through a small interface module (fki.ko). The project is still a stopgap in places, such as a merged cryptex, patched AMFI, and slower memory access than a native VM.",
+      "domain": "github.com",
+      "source_date": "2026-11-23",
+      "page_title": "GitHub - AFK-surf/xnulinux: XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux) · GitHub",
+      "tags": [
+        "github-repo",
+        "emulator",
+        "c",
+        "security"
+      ],
+      "markdown_path": "technical-topic/github-afk-surf-xnulinux-xnu-as-a-loadable-kernel-module-1503.md"
+    },
+    {
+      "id": 1509,
+      "url": "https://spelunkr.tv/",
+      "title": null,
+      "description": "spelunkr - TV from the Internet Archive",
+      "summary": "SPELUNKR — Cable TV, but weirder - spelunkr - TV from the Internet Archive",
+      "domain": "spelunkr.tv",
+      "source_date": "2026-11-22",
+      "page_title": "SPELUNKR — Cable TV, but weirder",
+      "tags": [
+        "tv",
+        "video"
+      ],
+      "markdown_path": "culture/spelunkr-cable-tv-but-weirder-1509.md"
+    },
+    {
+      "id": 1508,
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "title": null,
+      "description": "fast-anything - Don't rewrite it in Rust. Rewrite the 5% that's slow",
+      "summary": "fast-anything is a tool that profiles Python, JavaScript/TypeScript, Ruby, Java, Go, PHP, C/C++, C#, R, and other apps to find the few slow functions (typically about 5% of the code) and ports only those to Rust, using a coding agent. Each port is verified by replaying up to 500 recorded real calls plus generated edge cases against the original, and is enabled only if results match and it is actually faster, with one-command enable, disable, and benchmarking. In its published benchmarks, the approach yielded speedups ranging from about 2.7× to 116×, while avoiding the months of work and long compile times of a full Rust rewrite.",
+      "domain": "github.com",
+      "source_date": "2026-11-22",
+      "page_title": "GitHub - EL4CTEO/fast-anything: Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same. · GitHub",
+      "tags": [
+        "github-repo",
+        "python",
+        "rust",
+        "cli-tool"
+      ],
+      "markdown_path": "technical-topic/github-el4cteo-fast-anything-don-t-rewrite-it-in-rust-1508.md"
+    },
+    {
+      "id": 1507,
+      "url": "https://github.com/pithings/unkernel",
+      "title": null,
+      "description": "unkernel - A real Linux kernel, compiled to WebAssembly",
+      "summary": "unkernel is a project that compiles a real Linux kernel (version 7.x) to WebAssembly as a single module, letting you run a full Linux environment with a shell, package manager, persistent disk, and networking entirely in the browser or Node.js without installing anything. Unmodified aarch64 user-space binaries (including Alpine and Debian packages) run through emulation, while the kernel itself runs as compiled code, so programs get authentic Linux behavior. Key takeaways include fast boot (the Alpine prompt appears in about 0.3 seconds), near-native syscall and fork performance, and an open-source TypeScript SDK that lets developers embed Linux in their own applications.",
+      "domain": "github.com",
+      "source_date": "2026-11-22",
+      "page_title": "GitHub - pithings/unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second. · GitHub",
+      "tags": [
+        "github-repo",
+        "emulator",
+        "typescript",
+        "web-dev"
+      ],
+      "markdown_path": "technical-topic/github-pithings-unkernel-a-real-linux-kernel-compiled-to-1507.md"
+    },
+    {
+      "id": 1510,
+      "url": "https://eli.thegreenplace.net/2017/clojure-the-perfect-language-to-expand-your-brain/",
+      "title": null,
+      "description": "Clojure - The perfect language to expand your brain",
+      "summary": "Eli Bendersky argues that Clojure is an excellent choice for the \"learn next\" question because, as Alan Perlis put it, a language that doesn't change how you think about programming isn't worth knowing. As a modern Lisp, Clojure brings powerful ideas such as full macro support, higher-order functions, SQL-like sequence processing, protocol-based object-orientation, and built-in concurrency with persistent data structures, all combined into a coherent, pragmatic language.",
+      "domain": "eli.thegreenplace.net",
+      "source_date": "2026-11-21",
+      "page_title": "Clojure - the perfect language to expand your brain? - Eli Bendersky's website",
+      "tags": [
+        "clojure",
+        "lisp",
+        "common-lisp",
+        "tutorial"
+      ],
+      "markdown_path": "programming-language/clojure-the-perfect-language-to-expand-your-brain-eli-1510.md"
+    },
+    {
+      "id": 1511,
+      "url": "https://www.nytimes.com/2026/11/19/us/politics/alex-soros-jen-omalley-dillon-2028-democratic-presidential-race.html",
+      "title": null,
+      "description": "How to Run a Presidential Bid: Ex-Biden Chief Will Gather Aides of 2028 Hopefuls",
+      "summary": "How to Run a Presidential Bid: Ex-Biden Chief Will Gather Aides of 2028 Hopefuls",
+      "domain": "www.nytimes.com",
+      "source_date": "2026-11-20",
+      "page_title": null,
+      "tags": [
+        "politics",
+        "news"
+      ],
+      "markdown_path": "culture/how-to-run-a-presidential-bid-ex-biden-chief-will-gather-1511.md"
+    },
+    {
+      "id": 1512,
+      "url": "https://www.synology.com/en-uk/security/advisory/Synology_SA_26_21",
+      "title": null,
+      "description": "Synology security advisory",
+      "summary": "Synology's security advisory SA-26:21 covers a critical vulnerability (CVE-2026-120382, CVSS 9.8) in the OAuth API of DSM and BeeStation OS that lets remote attackers read or write arbitrary files and cause denial of service. Fixes are available for DSM 7.3 and 7.4 (upgrade to 7.3.2-86009-6 or 7.4.1-90080-2 or later), while patches for other DSM versions and BeeStation OS 1.5 are still ongoing. Users who cannot patch immediately should deactivate the OAuth Service package as a mitigation.",
+      "domain": "www.synology.com",
+      "source_date": "2026-11-19",
+      "page_title": "Synology_SA_26_21 | Synology Inc.",
+      "tags": [
+        "security",
+        "devops"
+      ],
+      "markdown_path": "technical-topic/synology-sa-26-21-synology-inc-1512.md"
+    },
+    {
+      "id": 1513,
+      "url": "https://www.wgbh.org/events/second-annual-ralph-lowell-lecture-featuring-marty-baron",
+      "title": null,
+      "description": "Second Ralph Lowell lecture featuring Marty Baron",
+      "summary": "Marty Baron, former editor of The Washington Post and The Boston Globe, delivers the second Ralph Lowell Annual Lecture on the enduring threats to First Amendment freedoms of expression and the press. He examines the tension between presidential power and a free press, addressing challenges such as White House press access restrictions, AI-driven disinformation, and shifting news consumption habits. He argues that a free press remains essential to protecting democracy and public discourse.",
+      "domain": "www.wgbh.org",
+      "source_date": "2026-11-16",
+      "page_title": "Second Ralph Lowell Annual Lecture featuring Marty Baron  | GBH",
+      "tags": [
+        "news",
+        "politics",
+        "ai"
+      ],
+      "markdown_path": "culture/second-ralph-lowell-annual-lecture-featuring-marty-baron-gbh-1513.md"
+    },
     {
       "id": 1499,
       "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
@@ -23631,42 +23807,42 @@
     {
       "name": "tutorial",
       "category": "technical_topic",
-      "count": 433
+      "count": 434
     },
     {
       "name": "ai",
       "category": "technical_topic",
-      "count": 372
+      "count": 374
     },
     {
       "name": "github-repo",
       "category": "technical_topic",
-      "count": 302
+      "count": 306
     },
     {
       "name": "academic-paper",
       "category": "technical_topic",
-      "count": 286
+      "count": 287
     },
     {
       "name": "llm",
       "category": "technical_topic",
-      "count": 274
+      "count": 275
     },
     {
       "name": "cli-tool",
       "category": "technical_topic",
-      "count": 235
+      "count": 236
     },
     {
       "name": "web-dev",
       "category": "technical_topic",
-      "count": 234
+      "count": 235
     },
     {
       "name": "video",
       "category": "culture",
-      "count": 234
+      "count": 235
     },
     {
       "name": "music",
@@ -23676,22 +23852,22 @@
     {
       "name": "news",
       "category": "culture",
-      "count": 146
+      "count": 148
     },
     {
       "name": "python",
       "category": "programming_language",
-      "count": 144
+      "count": 145
     },
     {
       "name": "devops",
       "category": "technical_topic",
-      "count": 143
+      "count": 144
     },
     {
       "name": "compilers",
       "category": "technical_topic",
-      "count": 128
+      "count": 129
     },
     {
       "name": "nonfiction-book",
@@ -23706,7 +23882,7 @@
     {
       "name": "security",
       "category": "technical_topic",
-      "count": 74
+      "count": 76
     },
     {
       "name": "database",
@@ -23719,39 +23895,39 @@
       "count": 53
     },
     {
+      "name": "politics",
+      "category": "culture",
+      "count": 45
+    },
+    {
+      "name": "physics",
+      "category": "science",
+      "count": 44
+    },
+    {
       "name": "biology",
       "category": "science",
       "count": 44
     },
     {
-      "name": "politics",
-      "category": "culture",
-      "count": 43
-    },
-    {
-      "name": "physics",
-      "category": "science",
-      "count": 43
-    },
-    {
       "name": "c",
       "category": "programming_language",
-      "count": 41
+      "count": 42
     },
     {
       "name": "rust",
       "category": "programming_language",
-      "count": 39
+      "count": 40
     },
     {
       "name": "lisp",
       "category": "programming_language",
-      "count": 38
+      "count": 39
     },
     {
       "name": "mathematics",
       "category": "science",
-      "count": 31
+      "count": 32
     },
     {
       "name": "javascript",
@@ -23759,19 +23935,19 @@
       "count": 28
     },
     {
+      "name": "emulator",
+      "category": "technical_topic",
+      "count": 24
+    },
+    {
       "name": "scheme",
       "category": "programming_language",
       "count": 22
     },
     {
-      "name": "emulator",
-      "category": "technical_topic",
-      "count": 22
-    },
-    {
       "name": "common-lisp",
       "category": "programming_language",
-      "count": 20
+      "count": 21
     },
     {
       "name": "gaming",
@@ -23781,17 +23957,17 @@
     {
       "name": "typescript",
       "category": "programming_language",
-      "count": 17
+      "count": 18
     },
     {
       "name": "clojure",
       "category": "programming_language",
-      "count": 17
+      "count": 18
     },
     {
       "name": "tv",
       "category": "culture",
-      "count": 16
+      "count": 17
     },
     {
       "name": "recipe",
@@ -23856,7 +24032,7 @@
     {
       "name": "elixir",
       "category": "programming_language",
-      "count": 5
+      "count": 6
     },
     {
       "name": "swift",
@@ -23897,7 +24073,7 @@
   "all_domains": [
     {
       "domain": "github.com",
-      "count": 171
+      "count": 175
     },
     {
       "domain": "www.threads.net",
@@ -23909,7 +24085,7 @@
     },
     {
       "domain": "www.nytimes.com",
-      "count": 34
+      "count": 35
     },
     {
       "domain": "simonwillison.net",
@@ -23968,15 +24144,15 @@
       "count": 6
     },
     {
+      "domain": "eli.thegreenplace.net",
+      "count": 6
+    },
+    {
       "domain": "gwern.net",
       "count": 6
     },
     {
       "domain": "dl.acm.org",
-      "count": 5
-    },
-    {
-      "domain": "eli.thegreenplace.net",
       "count": 5
     },
     {
@@ -23997,6 +24173,10 @@
     },
     {
       "domain": "mitpress.mit.edu",
+      "count": 4
+    },
+    {
+      "domain": "openai.com",
       "count": 4
     },
     {
@@ -24033,10 +24213,6 @@
     },
     {
       "domain": "medium.com",
-      "count": 3
-    },
-    {
-      "domain": "openai.com",
       "count": 3
     },
     {
@@ -24277,6 +24453,10 @@
     },
     {
       "domain": "www.theguardian.com",
+      "count": 2
+    },
+    {
+      "domain": "www.wgbh.org",
       "count": 2
     },
     {
@@ -26452,6 +26632,10 @@
       "count": 1
     },
     {
+      "domain": "spelunkr.tv",
+      "count": 1
+    },
+    {
       "domain": "spencer.wtf",
       "count": 1
     },
@@ -27032,6 +27216,10 @@
       "count": 1
     },
     {
+      "domain": "www.ias.edu",
+      "count": 1
+    },
+    {
       "domain": "www.ilograph.com",
       "count": 1
     },
@@ -27320,6 +27508,10 @@
       "count": 1
     },
     {
+      "domain": "www.synology.com",
+      "count": 1
+    },
+    {
       "domain": "www.taunton-ma.gov",
       "count": 1
     },
@@ -27397,10 +27589,6 @@
     },
     {
       "domain": "www.wbur.org",
-      "count": 1
-    },
-    {
-      "domain": "www.wgbh.org",
       "count": 1
     },
     {
