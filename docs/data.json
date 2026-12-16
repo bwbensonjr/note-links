@@ -1,6 +1,951 @@
 {
-  "exported_at": "2026-11-23T08:12:22.124748",
+  "exported_at": "2026-12-16T11:00:04.117583",
   "links": [
+    {
+      "id": 1514,
+      "url": "https://arxiv.org/abs/2612.23815",
+      "title": null,
+      "description": "Decoupling the Unix Dynamic Linker from the C Library",
+      "summary": "The paper argues that the Unix dynamic linker (loader) and the C library are tightly coupled, so anyone wanting to experiment with a custom loader must also replace the system libc, which discourages innovation. The authors define a small public interface that separates the loader (handling loading, linking, and thread-local storage) from libc (everything else), and they validate this with glibc, musl, and FreeBSD's libc without changing their ABIs. They demonstrate the benefit by building a from-scratch loader that works with all three libc implementations and adds features like load-time whole-program analysis for control-flow protection, each requiring only small loader changes.",
+      "domain": "arxiv.org",
+      "source_date": "2026-12-16",
+      "page_title": "[2612.23815] Decoupling the Unix Dynamic Linker from the C Library",
+      "tags": [
+        "academic-paper",
+        "c",
+        "compilers",
+        "security"
+      ],
+      "markdown_path": "technical-topic/2612-23815-decoupling-the-unix-dynamic-linker-from-the-c-1514.md"
+    },
+    {
+      "id": 1515,
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "title": null,
+      "description": "Principles of loop engineering",
+      "summary": "Loop Engineering is a practice for designing AI-driven loops that work autonomously, evaluate their own results, and self-correct over time, aiming for adaptability and meta-stability rather than perfection. The article outlines key principles for building these loops, including backpressure limits on open PRs, avoiding cyclic write ownership between agents, closing feedback loops with real usage data, giving each loop a single measurable purpose, keeping the harness inside the codebase, and including stop triggers and a manual kill switch. It also offers a throughput formula showing that raising the automerge ratio lets engineers handle far more changes without reviewing more.",
+      "domain": "jonathannen.com",
+      "source_date": "2026-12-15",
+      "page_title": "Principles of Loop Engineering",
+      "tags": [
+        "ai",
+        "devops",
+        "llm"
+      ],
+      "markdown_path": "technical-topic/principles-of-loop-engineering-1515.md"
+    },
+    {
+      "id": 1517,
+      "url": "https://stass.github.io/webcadr/",
+      "title": null,
+      "description": "MIT CADR Lisp Machine emulator",
+      "summary": "This page hosts \"webcadr,\" a browser-based emulator of the MIT CADR Lisp Machine, a workstation developed at MIT's Artificial Intelligence Laboratory. The page content is mostly interface elements, such as controls for pausing and saving a session, Space Cadet keyboard keys, and disk loading, and it is still loading with no disk opened. It offers little detail beyond that, so the emulator's features and setup would need to be checked elsewhere.",
+      "domain": "stass.github.io",
+      "source_date": "2026-12-13",
+      "page_title": "webcadr (development page)",
+      "tags": [
+        "emulator",
+        "lisp",
+        "github-repo",
+        "web-dev"
+      ],
+      "markdown_path": "technical-topic/webcadr-development-page-1517.md"
+    },
+    {
+      "id": 1516,
+      "url": "https://dl.acm.org/doi/pdf/10.1145/800136.804464",
+      "title": null,
+      "description": "Sussman G, Steele G, Constraints - a language for expressing almost-hierarchical descriptions, A/ Journal, Vol 14, August 1980,",
+      "summary": "Sussman G, Steele G, Constraints - a language for expressing almost-hierarchical descriptions, A/ Journal, Vol 14, August 1980,",
+      "domain": "dl.acm.org",
+      "source_date": "2026-12-13",
+      "page_title": null,
+      "tags": [
+        "academic-paper",
+        "ai",
+        "lisp"
+      ],
+      "markdown_path": "technical-topic/sussman-g-steele-g-constraints-a-language-for-expressing-1516.md"
+    },
+    {
+      "id": 1518,
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "title": null,
+      "description": "Underrated book recommendations",
+      "summary": "This Hacker News \"Ask HN\" thread asks users to share their favorite overlooked or niche books, spanning everything from fiction like Knut Hamsun's *Pan* to science and craft titles. The most-discussed picks lean toward cooking and food science, with recommendations such as Harold McGee's *On Food and Cooking*, Samin Nosrat's *Salt, Fat, Acid, Heat*, and Cheryl Mendelson's *Home Comforts*, plus Christopher Alexander's *A Pattern Language* for architecture and design. The thread highlights how a good niche book can change someone's practical skills or perspective.",
+      "domain": "news.ycombinator.com",
+      "source_date": "2026-12-12",
+      "page_title": "Ask HN: What are your favorite niche books? | Hacker News",
+      "tags": [
+        "nonfiction-book",
+        "fiction-book",
+        "social-media"
+      ],
+      "markdown_path": "culture/ask-hn-what-are-your-favorite-niche-books-hacker-news-1518.md"
+    },
+    {
+      "id": 1519,
+      "url": "https://portablemarkdown.com/",
+      "title": null,
+      "description": "Portable Markdown",
+      "summary": "Portable Markdown (PMD) is a plain-text document format that bundles text, styles, fonts, and images into a single .pmd file so that viewers reproduce the same line and page breaks everywhere. It extends CommonMark with features like fixed page layouts, tables with formulas, forms, comments, and page references. The page also offers an interactive browser viewer, command-line tools in Rust, and options to export PDFs, SVGs, or JSON.",
+      "domain": "portablemarkdown.com",
+      "source_date": "2026-12-11",
+      "page_title": "Portable Markdown (PMD) – Markdown with a fixed page layout",
+      "tags": [
+        "rust",
+        "cli-tool",
+        "web-dev"
+      ],
+      "markdown_path": "programming-language/portable-markdown-pmd-markdown-with-a-fixed-page-layout-1519.md"
+    },
+    {
+      "id": 1522,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "title": null,
+      "description": "Gemini Transcribe models",
+      "summary": "Google has launched Gemini Transcribe Live 1 for real-time streaming across 88 languages, suited to voice agents and noisy phone calls, and Gemini Transcribe 1 for batch transcription of audio up to eight hours long with word-level timestamps and speaker separation for up to eight speakers. Both models offer higher accuracy than their predecessors, support custom vocabularies of up to 1,000 terms, and are available now through the Gemini API, Google AI Studio, and Gemini for business.",
+      "domain": "blog.google",
+      "source_date": "2026-12-10",
+      "page_title": "Gemini Transcribe 1: Higher-accuracy AI speech-to-text",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "markdown_path": "technical-topic/gemini-transcribe-1-higher-accuracy-ai-speech-to-text-1522.md"
+    },
+    {
+      "id": 1521,
+      "url": "https://thanosapollo.org/posts/romacs-intro/",
+      "title": null,
+      "description": "Romacs - Emacs in Rust",
+      "summary": "Romacs is a new Emacs reimplementation in Rust, built by the author because GNU Emacs could not keep up with a modern multi-tasking workflow that includes code, browsing, PDFs, mail, terminals, and AI agent orchestration. Its core idea is to move per-key, per-edit, and per-frame work into Rust with data kept there, using a B-tree syntax index, worker VMs, and a wgpu render thread, which yields speedups such as 181x for syntax-ppss and 1,120x for a keep-lines freeze, while still keeping Elisp semantics for commands and customization. The 0.1.0 release targets Linux only, drops terminal mode, and does not aim for full GNU Emacs parity, though the author acknowledges GNU's native compilation remains about 3x faster on tight pure-Elisp loops.",
+      "domain": "thanosapollo.org",
+      "source_date": "2026-12-10",
+      "page_title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded | Thanos Apollo",
+      "tags": [
+        "rust",
+        "lisp",
+        "emulator",
+        "ai",
+        "tutorial"
+      ],
+      "markdown_path": "programming-language/romacs-emacs-in-rust-180x-faster-and-finally-multi-threaded-1521.md"
+    },
+    {
+      "id": 1520,
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "title": null,
+      "description": "Unbricking Google WiFi puck",
+      "summary": "The author unbricked five Google WiFi pucks that refused the standard OpenWrt flashing procedure, which forum consensus blamed on newer firmware and which seemed to require an expensive SPI programmer. The fix was a $7 debug cable, removing a write-protect screw, and running `enable_dev_usb_boot` from the puck's debug shell, after which the normal flashing process worked.",
+      "domain": "ollyconn.com",
+      "source_date": "2026-12-10",
+      "page_title": "unbricking six google wifi pucks for $7, by rubberducking claude past every wall | ollyconn",
+      "tags": [
+        "tutorial",
+        "llm",
+        "security"
+      ],
+      "markdown_path": "technical-topic/unbricking-six-google-wifi-pucks-for-7-by-rubberducking-1520.md"
+    },
+    {
+      "id": 1523,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "title": null,
+      "description": "Nano Banana 3",
+      "summary": "Google has released Nano Banana 3, its most precise image model, which lets users isolate and edit individual objects, split images into editable layers, and create transparent backgrounds while keeping the rest of the scene intact. It also offers better character consistency across multi-turn edits, text rendering, and upscaling up to 8K. The model is rolling out globally in the Gemini app, Google AI Studio, Google Flow, and creative tools like Adobe and Figma, and its outputs carry SynthID watermarks and C2PA content credentials to verify AI origin.",
+      "domain": "blog.google",
+      "source_date": "2026-12-08",
+      "page_title": "Introducing Nano Banana 3",
+      "tags": [
+        "ai",
+        "news",
+        "security"
+      ],
+      "markdown_path": "technical-topic/introducing-nano-banana-3-1523.md"
+    },
+    {
+      "id": 1524,
+      "url": "https://chess-visualization.joshuadam.com/",
+      "title": null,
+      "description": "A visual catalog of chess openings",
+      "summary": "This page appears to be a visual catalog of chess openings, presented as an interactive diagram where you can zoom, drag, and click on individual board positions. The page content itself contains only navigation instructions, so the details of the openings covered can't be confirmed from what was provided.",
+      "domain": "chess-visualization.joshuadam.com",
+      "source_date": "2026-12-07",
+      "page_title": "Chess openings",
+      "tags": [
+        "gaming",
+        "web-dev"
+      ],
+      "markdown_path": "culture/chess-openings-1524.md"
+    },
+    {
+      "id": 1527,
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "title": null,
+      "description": "Avoiding LLM UI foibles",
+      "summary": "This GitHub gist is a guide, written as functional text for AI agents, that catalogues \"UI smells\" LLMs tend to produce, such as decorative monospace eyebrows, fake status badges, purple gradient monocultures, nested card containers, emoji prefixes, and performative marketing copy. It explains that these come from training biases like distributional convergence on generic web templates and RLHF rewarding flashy output, plus context leakage where internal prompt details end up in user-facing text. The core takeaway is to apply the filmmaker's principle of the \"motivated move\": every visual flourish or line of copy should help users understand the tool, its state, or their next action, and otherwise be cut.",
+      "domain": "gist.github.com",
+      "source_date": "2026-12-06",
+      "page_title": "LLM UI Smells · GitHub",
+      "tags": [
+        "llm",
+        "web-dev",
+        "ai",
+        "tutorial"
+      ],
+      "markdown_path": "technical-topic/llm-ui-smells-github-1527.md"
+    },
+    {
+      "id": 1526,
+      "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+      "title": null,
+      "description": "Stanford Lecture - Dr. Donald Knuth - Claude and the art of computer programming",
+      "summary": "The page content only includes YouTube's footer links (About, Copyright, Terms, Privacy Policy, and similar), so it doesn't contain the lecture itself. Your note describes it as a Stanford lecture by Dr. Donald Knuth on Claude and the art of computer programming, but I can't summarize its substance. To get a summary, paste the video's transcript or description.",
+      "domain": "www.youtube.com",
+      "source_date": "2026-12-06",
+      "page_title": "- YouTube",
+      "tags": [
+        "video",
+        "llm",
+        "ai",
+        "tutorial"
+      ],
+      "markdown_path": "culture/youtube-1526.md"
+    },
+    {
+      "id": 1525,
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "title": null,
+      "description": "Open Music Theory version 2",
+      "summary": "Open Music Theory version 2",
+      "domain": "viva.pressbooks.pub",
+      "source_date": "2026-12-06",
+      "page_title": null,
+      "tags": [
+        "music",
+        "nonfiction-book",
+        "tutorial"
+      ],
+      "markdown_path": "culture/open-music-theory-version-2-1525.md"
+    },
+    {
+      "id": 1533,
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "title": null,
+      "description": "The bitter lesson for agent memory - Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence",
+      "summary": "The article argues that agent memory should follow the \"bitter lesson\": rather than building elaborate, hand-engineered memory systems, letting an agent run SQL queries and search over its own immutable event log matches or beats specialized memory systems on major benchmarks and scales with model intelligence. The author contends that compressing experience into extracted facts or summaries loses task-relevant information, whereas agentic search defers compression until query time. The piece frames memory as information that reduces future uncertainty and surveys open-loop versus closed-loop approaches to encoding, consolidation, and retrieval.",
+      "domain": "hatchery.build",
+      "source_date": "2026-12-05",
+      "page_title": "The bitter lesson for agent memory - Hatchery",
+      "tags": [
+        "ai",
+        "llm",
+        "database"
+      ],
+      "markdown_path": "technical-topic/the-bitter-lesson-for-agent-memory-hatchery-1533.md"
+    },
+    {
+      "id": 1532,
+      "url": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html",
+      "title": null,
+      "description": "The Bitter Lesson",
+      "summary": "Rich Sutton's essay argues that 70 years of AI research show that general methods leveraging massive computation, such as search and learning, consistently outperform approaches that build in human knowledge, largely because of Moore's law and the exponentially falling cost of computation. Researchers repeatedly resisted this lesson in fields like chess, Go, speech recognition, and computer vision, favoring human-centric methods that helped in the short term but plateaued in the long run. The key takeaway is that AI systems should be built with scalable meta-methods that discover complexity on their own, rather than encoding our own understanding of how we think minds work.",
+      "domain": "www.incompleteideas.net",
+      "source_date": "2026-12-05",
+      "page_title": "The Bitter Lesson",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "markdown_path": "technical-topic/the-bitter-lesson-1532.md"
+    },
+    {
+      "id": 1531,
+      "url": "https://www.youtube.com/watch?v=gzyvAcn90YQ",
+      "title": null,
+      "description": "Peter Gabriel - *Face the Wall*",
+      "summary": "This YouTube page is for Peter Gabriel's \"Face the Wall (Dark-Side Mix),\" but the scraped text contains only site navigation and footer links. It has no video description, lyrics, or other details about the track, so no key takeaways can be drawn from the page itself.",
+      "domain": "www.youtube.com",
+      "source_date": "2026-12-05",
+      "page_title": "Peter Gabriel - Face the Wall (Dark-Side Mix) - YouTube",
+      "tags": [
+        "music",
+        "video"
+      ],
+      "markdown_path": "culture/peter-gabriel-face-the-wall-dark-side-mix-youtube-1531.md"
+    },
+    {
+      "id": 1530,
+      "url": "https://www.youtube.com/watch?v=CtxuF6wESZA",
+      "title": null,
+      "description": "Rick Beato interviews Peter Gabriel",
+      "summary": "The page contains only YouTube's site footer, with no video description, transcript, or other details about the interview. Based on your note, it is a Rick Beato interview with Peter Gabriel, but I can't confirm the topics discussed or any key takeaways from the page itself.",
+      "domain": "www.youtube.com",
+      "source_date": "2026-12-05",
+      "page_title": "The Peter Gabriel Interview - YouTube",
+      "tags": [
+        "video",
+        "music"
+      ],
+      "markdown_path": "culture/the-peter-gabriel-interview-youtube-1530.md"
+    },
+    {
+      "id": 1529,
+      "url": "https://cleanyour.tv/",
+      "title": null,
+      "description": "Your TV, minus the ads, for Android TV and Google TV",
+      "summary": "CleanYourTV is an open-source project (65,000+ GitHub stars) that removes ads and bloatware from Android TV and Google TV devices and replaces the home screen with a clean launcher, without rooting the TV and with a single command to undo all changes. The page walks users through setup with a copyable prompt for a coding assistant, which connects to the TV over Wi-Fi ADB, and notes that it works on most Android TV/Google TV sets but not on Samsung, LG, Roku, or Fire TV, which need a separate guide.",
+      "domain": "cleanyour.tv",
+      "source_date": "2026-12-05",
+      "page_title": "CleanYourTV: remove ads and bloat from Android TV and Google TV",
+      "tags": [
+        "github-repo",
+        "tutorial",
+        "cli-tool",
+        "llm"
+      ],
+      "markdown_path": "technical-topic/cleanyourtv-remove-ads-and-bloat-from-android-tv-and-google-1529.md"
+    },
+    {
+      "id": 1528,
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "title": null,
+      "description": "An OS with no threads - The Actor Model",
+      "summary": "DbgOS, a hobby operating system written from scratch in Rust, uses the actor model for concurrency: independent actors communicate only by message passing, with no threads, shared writable memory, or locks. Each message handler runs to completion without blocking or preemption, and async tasks let long-running work be split into resumable steps. These rules eliminate most concurrency bugs by construction and enable strong data partitioning and hot-swapping modules without losing state.",
+      "domain": "www.timdbg.com",
+      "source_date": "2026-12-05",
+      "page_title": "An OS with no threads - The Actor Model // TimDbg",
+      "tags": [
+        "rust",
+        "distributed-systems",
+        "tutorial"
+      ],
+      "markdown_path": "programming-language/an-os-with-no-threads-the-actor-model-timdbg-1528.md"
+    },
+    {
+      "id": 1535,
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "title": null,
+      "description": "Rex is now available to everyone",
+      "summary": "Superlogical has opened its Rex terminal to everyone for free, removing the waitlist and requiring no account, after two months of beta testing that drew feedback from around 140,000 invitees. Rex is a terminal with a multiplexer backend that keeps sessions running across devices and servers, and it can be driven by agents and scripts through its CLI. It is available now for macOS, iPhone, iPad, and as a server for Linux, Windows, and FreeBSD, with no telemetry and a native Windows release expected in early 2027.",
+      "domain": "www.superlogical.com",
+      "source_date": "2026-12-03",
+      "page_title": "Rex is now available to everyone — Superlogical",
+      "tags": [
+        "cli-tool",
+        "devops",
+        "ai"
+      ],
+      "markdown_path": "technical-topic/rex-is-now-available-to-everyone-superlogical-1535.md"
+    },
+    {
+      "id": 1534,
+      "url": "https://guitarist.tools/",
+      "title": null,
+      "description": "A free and open source tool for practicing guitar and breaking down songs to stems",
+      "summary": "guitarist.tools is a free, open-source guitar practice studio whose Songs Studio desktop release lets you add any song from your library and separate it locally into vocals, drums, bass, and lead/rhythm guitar stems using AI. Key features include muting the guitar to play along, slowing down tricky solos, looping sections, and a Smart Metronome that follows the track's tempo changes bar by bar. It also offers named markers, saved loops, synced tabs, and video support.",
+      "domain": "guitarist.tools",
+      "source_date": "2026-12-03",
+      "page_title": "guitarist.tools — Free Open-Source Guitar Practice Studio",
+      "tags": [
+        "music",
+        "ai",
+        "github-repo"
+      ],
+      "markdown_path": "culture/guitarist-tools-free-open-source-guitar-practice-studio-1534.md"
+    },
+    {
+      "id": 1537,
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "title": null,
+      "description": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "summary": "Based on its title, this Simon Willison post argues that illustrations created through code, such as SVG generated by AI language models, are more useful than images from dedicated image-generation models. The page content provided includes only the title and links to other recent articles, so I couldn't verify the specific examples or reasoning behind that claim.",
+      "domain": "simonwillison.net",
+      "source_date": "2026-12-02",
+      "page_title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "markdown_path": "technical-topic/code-driven-ai-illustrations-are-more-useful-than-images-1537.md"
+    },
+    {
+      "id": 1536,
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "title": null,
+      "description": "Goals don’t work",
+      "summary": "The article argues that goals often fail because they're disconnected from daily routines, leading to frustration, abandoned projects, and an endless cycle of dissatisfaction. Instead of starting with goals, the author suggests focusing on the content of everyday life: reviewing each day, identifying the areas you want to grow in, and aligning daily choices with your personal values. This bottom-up approach, the author claims, brings both greater authenticity and more consistent progress.",
+      "domain": "adam.ci",
+      "source_date": "2026-12-02",
+      "page_title": "Goals don’t work | The Freight Train",
+      "tags": [
+        "psychology"
+      ],
+      "markdown_path": "science/goals-don-t-work-the-freight-train-1536.md"
+    },
+    {
+      "id": 1540,
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "title": null,
+      "description": "Bacteria Linked to Inflammatory Bowel Disease Identified With Help From Millions of Gamers",
+      "summary": "Researchers at UC San Diego and McGill University used AI trained on data from about 20,000 players of a science-based minigame in Borderlands 3 to identify two gut bacteria, Alistipes and Pseudoruminococcus, linked to inflammatory bowel disease. The findings suggest these bacteria may play a role in the disease's development and progression, and they highlight the potential of video games as a large-scale citizen science tool for biomedical research.",
+      "domain": "today.ucsd.edu",
+      "source_date": "2026-12-01",
+      "page_title": "Bacteria Linked to Inflammatory Bowel Disease Identified With Help From Millions of Gamers",
+      "tags": [
+        "biology",
+        "gaming",
+        "ai"
+      ],
+      "markdown_path": "science/bacteria-linked-to-inflammatory-bowel-disease-identified-1540.md"
+    },
+    {
+      "id": 1539,
+      "url": "https://aphyr.com/posts/432-rip-kovacs",
+      "title": null,
+      "description": "RIP kovacs - A story of years hosting on linode",
+      "summary": "Aphyr is shutting down \"kovacs,\" the Debian VM on Linode that has hosted aphyr.com and his personal mail, web, and tools since 2005, marking twenty years of self-hosting. The post reflects on the evolution of his setup, from early tilde accounts and homegrown blog engines to the growing challenges of spam, traffic spikes, and AI scrapers. Ultimately, he explains that the escalating pace of severe software vulnerabilities made it unsustainable for a part-time sysadmin to keep up, so he moved the site to Fly.io and outsourced his email.",
+      "domain": "aphyr.com",
+      "source_date": "2026-12-01",
+      "page_title": "RIP, Kovacs",
+      "tags": [
+        "devops",
+        "security",
+        "web-dev"
+      ],
+      "markdown_path": "technical-topic/rip-kovacs-1539.md"
+    },
+    {
+      "id": 1538,
+      "url": "https://get-aksh.com/blog/chez-from-a-clojurian-perspective",
+      "title": null,
+      "description": "Chez from a Clojurian perspective",
+      "summary": "The author, a Clojure developer, reviews a year of building a rich text editor in Chez Scheme, comparing the two languages across syntax, polymorphism, macros, continuations, interactive development, and libraries. They find Scheme's explicit bracketing and syntax-case macros powerful once learned, and its condition system and C FFI valuable, but they consider its lack of data literals, generic collection functions, and truly interactive module workflow significant drawbacks compared to Clojure.",
+      "domain": "get-aksh.com",
+      "source_date": "2026-12-01",
+      "page_title": "Chez from a Clojurian perspective — Aksh",
+      "tags": [
+        "scheme",
+        "clojure",
+        "lisp",
+        "tutorial"
+      ],
+      "markdown_path": "programming-language/chez-from-a-clojurian-perspective-aksh-1538.md"
+    },
+    {
+      "id": 1543,
+      "url": "https://devicedaw.github.io/",
+      "title": null,
+      "description": "Device - Free and open source cross-platform DAW",
+      "summary": "Device is a free, open-source, cross-platform digital audio workstation (DAW) with no subscription required. It lets you draw notes in a piano roll, then quantize, transpose, or humanize them and paint in dynamics. You can also connect a MIDI keyboard and record your playing directly.",
+      "domain": "devicedaw.github.io",
+      "source_date": "2026-11-30",
+      "page_title": "Device DAW — Your studio. No subscription.",
+      "tags": [
+        "music",
+        "github-repo"
+      ],
+      "markdown_path": "culture/device-daw-your-studio-no-subscription-1543.md"
+    },
+    {
+      "id": 1542,
+      "url": "https://unya.github.io/xl1200-emu/",
+      "title": null,
+      "description": "Symbolics XL12000 Lisp Machine Emulator",
+      "summary": "This page presents an open-source emulator for the Symbolics XL1200 Lisp Machine, written in C11, that emulates the 40-bit tagged Ivory Rev 4A processor and boots unmodified Genera 8.3 firmware and software. It includes its own open-source Boot PROM, so users can run it without original Symbolics binaries, though physical Boot PROM dumps are also supported. Key highlights include a fast strict-W^X x86-64 JIT reaching roughly 113–122 MIPS, FrameThrower graphics and paravirtualization features, cross-platform builds for Linux, Windows, and macOS, and extensive documentation.",
+      "domain": "unya.github.io",
+      "source_date": "2026-11-30",
+      "page_title": "Overview — Ivory XL1200 Emulator",
+      "tags": [
+        "emulator",
+        "lisp",
+        "c",
+        "compilers"
+      ],
+      "markdown_path": "technical-topic/overview-ivory-xl1200-emulator-1542.md"
+    },
+    {
+      "id": 1541,
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "title": null,
+      "description": "Sudoku puzzle assumption - uniqueness",
+      "summary": "This article explains the \"uniqueness\" assumption in Sudoku, the unstated rule that a valid puzzle has exactly one solution, and how it enables solving techniques like Unique Rectangles and Bivalue Universal Graves (BUGs). The author argues these methods are logically interesting and don't detract from the solving experience, since they only rule out patterns that would produce multiple solutions. The post also recommends the \"Sudoku+\" iOS app for practicing these techniques and Cracking the Cryptic on YouTube for watching others solve puzzles.",
+      "domain": "cyrusjavan.com",
+      "source_date": "2026-11-30",
+      "page_title": "Sudoku's Hidden Rule | Cyrus Javan",
+      "tags": [
+        "gaming",
+        "mathematics",
+        "video"
+      ],
+      "markdown_path": "culture/sudoku-s-hidden-rule-cyrus-javan-1541.md"
+    },
+    {
+      "id": 1547,
+      "url": "https://arxiv.org/abs/2603.01615",
+      "title": null,
+      "description": "Closing the Gap Between Float and Posit Hardware Efficiency",
+      "summary": "The paper proposes the b-posit, a bounded variant of the posit number format for HPC and AI, which caps the regime field at 6 bits to simplify hardware decode-encode logic. The authors report that 32-bit b-posit decoders and encoders use roughly 60-80% less power, area, or latency than standard posit hardware, and they match or beat IEEE 32-bit float hardware while keeping posits' more accurate and cleaner numerical behavior. They argue the b-posit should inform future revisions of the Posit Standard.",
+      "domain": "arxiv.org",
+      "source_date": "2026-11-29",
+      "page_title": "[2603.01615] Closing the Gap Between Float and Posit Hardware Efficiency",
+      "tags": [
+        "academic-paper",
+        "ai",
+        "mathematics"
+      ],
+      "markdown_path": "technical-topic/2603-01615-closing-the-gap-between-float-and-posit-hardware-1547.md"
+    },
+    {
+      "id": 1546,
+      "url": "https://github.com/andrepd/posit-rust/",
+      "title": null,
+      "description": "posit-rust - A software implementation of the Posit floating point format",
+      "summary": "This GitHub repository provides fast-posit, a software implementation of the Posit floating-point format in Rust, which is proposed as an alternative to IEEE 754 floats for domains like neural networks and HPC. Its key advantages include higher accuracy and dynamic range for the same bit width, deterministic and portable results, no signed zeros, subnormals, or redundant NaNs, and a quire type for exact sums and dot products. The crate prioritizes correctness (verified against an arbitrary-precision oracle), performance (competitive with other posit libraries), and readable, well-documented code.",
+      "domain": "github.com",
+      "source_date": "2026-11-29",
+      "page_title": "GitHub - andrepd/posit-rust: Software implementation of the Posit floating point format · GitHub",
+      "tags": [
+        "rust",
+        "github-repo",
+        "mathematics"
+      ],
+      "markdown_path": "programming-language/github-andrepd-posit-rust-software-implementation-of-the-1546.md"
+    },
+    {
+      "id": 1545,
+      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "title": null,
+      "description": "Beating Floating Point at its Own Game: Posit Arithmetic",
+      "summary": "Gustafson and Yonemoto introduce the posit, a new number format designed as a drop-in replacement for IEEE 754 floating-point numbers. Posits offer larger dynamic range, higher accuracy, better closure, bitwise reproducibility, simpler hardware, and simpler exception handling, and they never overflow to infinity or underflow to zero. Benchmarks show that low-precision posits outperform approximate computing methods, and high-precision posits can often replace 64-bit floats with 32-bit posits.",
+      "domain": "www.johngustafson.net",
+      "source_date": "2026-11-29",
+      "page_title": null,
+      "tags": [
+        "academic-paper",
+        "mathematics"
+      ],
+      "markdown_path": "technical-topic/beating-floating-point-at-its-own-game-posit-arithmetic-1545.md"
+    },
+    {
+      "id": 1544,
+      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+      "title": null,
+      "description": "The M-Vave FM-1 FM Synthesizer And The Success Of Open Source",
+      "summary": "The article covers the M-Vave FM-1, a low-cost, pocket-sized synthesizer modeled on the Yamaha DX7, and how its open-source firmware community has flourished since its June 2026 release. Reverse engineering led to projects like Felucca and SLOOP, a four-track groovebox, and The Firmware Hub now lists 277 custom firmware options. The author praises M-Vave for supporting this community with tools and documentation, while warning that many AI-generated firmwares are low quality and can brick the device if installed on the wrong model.",
+      "domain": "www.hashbangcode.com",
+      "source_date": "2026-11-29",
+      "page_title": "The M-Vave FM-1 FM Synthesizer And The Success Of Open Source | #! code",
+      "tags": [
+        "music",
+        "ai"
+      ],
+      "markdown_path": "culture/the-m-vave-fm-1-fm-synthesizer-and-the-success-of-open-1544.md"
+    },
+    {
+      "id": 1551,
+      "url": "https://archive95.net/view-roteiro/http://cuiwww.unige.ch:80/eao/www/TclTk.html",
+      "title": null,
+      "description": "Reference to Schemepkg for calling Scheme from Tcl/Tk",
+      "summary": "The page is a mid-1990s Virtual Library index of resources for Tcl and Tk, the scripting language and GUI toolkit, last updated May 1996. It catalogs official distribution sites (Tcl/Tk moved to Sun Microsystems after John Ousterhout joined), books and free online drafts, FTP mirrors, extensions like TclX, Tcl-DP, and TIX, bindings to other languages, and related tools. Among the interface listings is Schemepkg, which lets Tcl scripts evaluate Scheme code and requires Brent Benson's libscheme.",
+      "domain": "archive95.net",
+      "source_date": "2026-11-28",
+      "page_title": "The World-Wide Web Virtual Library: Tcl and Tk",
+      "tags": [
+        "scheme"
+      ],
+      "markdown_path": "programming-language/the-world-wide-web-virtual-library-tcl-and-tk-1551.md"
+    },
+    {
+      "id": 1550,
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "title": null,
+      "description": "Knuth overwhelmed by LLM generated error reports",
+      "summary": "Donald Knuth has announced a temporary moratorium on accepting error reports for his books, because LLM-assisted readers are submitting reports faster than he can verify them, and most recent reports are duplicates of known issues. He will not review reports submitted after November 25, 2026, until he posts an updated list of known errors for each affected book. Readers should check his page for which books are currently accepting errata.",
+      "domain": "www-cs-faculty.stanford.edu",
+      "source_date": "2026-11-28",
+      "page_title": "Knuth: Moratorium",
+      "tags": [
+        "nonfiction-book",
+        "llm",
+        "ai"
+      ],
+      "markdown_path": "culture/knuth-moratorium-1550.md"
+    },
+    {
+      "id": 1549,
+      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+      "title": null,
+      "description": "Loom seamlessly combines weaving, knitting and braiding",
+      "summary": "Cornell researchers led by François Guimbretière developed Kneadix, a multi-process loom that switches between weaving, braiding, and knit-like techniques by treating them as yarn-twisting processes, allowing new textile shapes and hybrid fabrics. The design uses rotating horn gears to let any yarn swap between warp and weft mid-fabric, along with a retractable comb and sensor-based tensioners, and it earned a Best Paper Award at UIST 2025. The team sees potential for high-performance garments and smart clothing with embedded wires, and plans to release a low-cost 3D-printable version, though programming and yarn tracking still need improvement.",
+      "domain": "news.cornell.edu",
+      "source_date": "2026-11-28",
+      "page_title": "Loom seamlessly combines weaving, knitting and braiding | Cornell Chronicle",
+      "tags": [
+        "news",
+        "academic-paper"
+      ],
+      "markdown_path": "culture/loom-seamlessly-combines-weaving-knitting-and-braiding-1549.md"
+    },
+    {
+      "id": 1548,
+      "url": "https://en.wikipedia.org/wiki/Lydian_Chromatic_Concept_of_Tonal_Organization",
+      "title": null,
+      "description": "Lydian Chromatic Concept of Tonal Organization - George Russell",
+      "summary": "The Lydian Chromatic Concept of Tonal Organization is a 1953 jazz music theory book by George Russell that serves as the founding text of the Lydian Chromatic Concept, which holds that all music is based on the tonal gravity of the Lydian mode. Russell derives the Lydian scale by stacking fifths and builds a 12-note chromatic scale using only Pythagorean intervals. The theory strongly influenced modal jazz, shaping recordings by Miles Davis and Bill Evans such as *Kind of Blue* and John Coltrane's approach in pieces like \"Giant Steps.\"",
+      "domain": "en.wikipedia.org",
+      "source_date": "2026-11-28",
+      "page_title": "Lydian Chromatic Concept of Tonal Organization - Wikipedia",
+      "tags": [
+        "music",
+        "nonfiction-book"
+      ],
+      "markdown_path": "culture/lydian-chromatic-concept-of-tonal-organization-wikipedia-1548.md"
+    },
+    {
+      "id": 1556,
+      "url": "https://sessiongraph.ai/",
+      "title": null,
+      "description": "Visualize your coding agent history",
+      "summary": "SessionGraph is a local tool that collects session histories from many coding agents (such as Claude Code, Codex, Cursor, and OpenCode) into one searchable, interactive graph. You can run it with `npx sessiongraph`, which indexes your sessions and opens a desktop app, with everything staying on your machine. It also supports searching across sessions via a CLI-style tool or HTTP API, and lets you compare graphs with friends and colleagues.",
+      "domain": "sessiongraph.ai",
+      "source_date": "2026-11-27",
+      "page_title": "SessionGraph — Visualize your coding agent history",
+      "tags": [
+        "cli-tool",
+        "ai",
+        "javascript"
+      ],
+      "markdown_path": "technical-topic/sessiongraph-visualize-your-coding-agent-history-1556.md"
+    },
+    {
+      "id": 1555,
+      "url": "https://www.youtube.com/watch?v=4XpnKHJAok8",
+      "title": null,
+      "description": "Linus Torvalds on git",
+      "summary": "The page only contains YouTube's footer links and copyright notice, so it doesn't include the video's actual content. Based on the title, it appears to be a \"Tech Talk\" video in which Linus Torvalds, the creator of Git, discusses the version control system. To summarize the video's key points, you would need a transcript or a page that includes its description or captions.",
+      "domain": "www.youtube.com",
+      "source_date": "2026-11-27",
+      "page_title": "Tech Talk: Linus Torvalds on git - YouTube",
+      "tags": [
+        "video",
+        "cli-tool",
+        "devops"
+      ],
+      "markdown_path": "culture/tech-talk-linus-torvalds-on-git-youtube-1555.md"
+    },
+    {
+      "id": 1554,
+      "url": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
+      "title": null,
+      "description": "Build your own amp modeler: the modeling world’s biggest disruptor launches $78 DIY pedal kit that hosts NAM A2 captures",
+      "summary": "TONE3000 has partnered with Daisy Audio to release a $77.98 DIY pedal kit that acts as a capture and impulse response player, able to host hundreds of thousands of free NAM A2 amp and effect captures. Every part of the design is open source, including firmware, schematics, and the circuit board, and the build involves about 150 solder joints, so TONE3000 recommends completing at least two home builds beforehand. The pedal offers four presets, a three-band EQ, and input, output, and noise gate controls.",
+      "domain": "www.guitarworld.com",
+      "source_date": "2026-11-27",
+      "page_title": "Build your own amp modeler: TONE3000 launches DIY pedal kit that hosts NAM A2 captures | Guitar World",
+      "tags": [
+        "music",
+        "emulator"
+      ],
+      "markdown_path": "culture/build-your-own-amp-modeler-tone3000-launches-diy-pedal-kit-1554.md"
+    },
+    {
+      "id": 1553,
+      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "title": null,
+      "description": "GPT 6.2 Astra Solves a Historical Mystery",
+      "summary": "The author, Mark Humphries, tested OpenAI's unreleased GPT-6.2 Astra on an open historical problem: identifying the anonymous artist of an 1808 sketchbook held at Yale's Beinecke Library. The model found the answer in about 22 minutes using public sources, including a little-known document in a paper archive that it predicted would confirm its hypothesis. The post argues this shows AI beginning to make historical discoveries in non-deterministic fields, not just in mathematics.",
+      "domain": "generativehistory.substack.com",
+      "source_date": "2026-11-27",
+      "page_title": "GPT 6.2 Astra Solves a Historical Mystery",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "markdown_path": "technical-topic/gpt-6-2-astra-solves-a-historical-mystery-1553.md"
+    },
+    {
+      "id": 1552,
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "title": null,
+      "description": "DeepCrossAttention (DCA), an architecture that enhances transformer networks by using learnable weights and depth-wise cross-attention to dynamically combine outputs from previous layers",
+      "summary": "DeepCrossAttention (DCA) is a transformer architecture that replaces standard residual connections, which weight all prior layers equally and cause information dilution, with learnable, depth-wise cross-attention that dynamically routes features from earlier layers. Presented at ICML 2025, DCA reaches the same quality up to five times faster on language modeling benchmarks, and it can cut model depth and parameters by roughly 30% in some setups. It adds less than 0.2% to the parameter count and can even be retrofitted onto pre-trained transformers, and similar dynamic residual methods, such as Moonshot AI's attention residuals, are also gaining adoption.",
+      "domain": "research.google",
+      "source_date": "2026-11-27",
+      "page_title": "Supercharging transformer residual connections",
+      "tags": [
+        "ai",
+        "llm",
+        "academic-paper"
+      ],
+      "markdown_path": "technical-topic/supercharging-transformer-residual-connections-1552.md"
+    },
+    {
+      "id": 1561,
+      "url": "https://github.com/intel/intel-one-mono",
+      "title": null,
+      "description": "Intel One Mono font",
+      "summary": "Intel One Mono is a free, open-source monospaced font family designed by Frere-Jones Type with Intel's brand team and VMLY&R, optimized for legibility to reduce developer eyestrain and coding errors, with feedback from low-vision and legally blind developers. It comes in four weights (Light, Regular, Medium, Bold) with matching italics, supports over 200 Latin-script languages, and offers programming ligatures and other OpenType features. The repository also provides installation and code editor setup guidance, screen size recommendations, and editable UFO source files for customization.",
+      "domain": "github.com",
+      "source_date": "2026-11-26",
+      "page_title": "GitHub - intel/intel-one-mono: Intel One Mono font repository · GitHub",
+      "tags": [
+        "github-repo",
+        "tutorial"
+      ],
+      "markdown_path": "technical-topic/github-intel-intel-one-mono-intel-one-mono-font-repository-1561.md"
+    },
+    {
+      "id": 1560,
+      "url": "https://leancrew.com/all-this/2026/10/xkcd-and-fourier/",
+      "title": null,
+      "description": "XKCD and Fourier",
+      "summary": "This blog post by Dr. Drang discusses XKCD's comic about Fourier series and the Gibbs phenomenon, which causes ringing near discontinuities that doesn't shrink as more terms are added, instead concentrating at the corners. The author notes that understanding this behavior makes the comic's joke less funny to someone familiar with Fourier approximations.",
+      "domain": "leancrew.com",
+      "source_date": "2026-11-26",
+      "page_title": "XKCD and Fourier - All this",
+      "tags": [
+        "mathematics"
+      ],
+      "markdown_path": "science/xkcd-and-fourier-all-this-1560.md"
+    },
+    {
+      "id": 1559,
+      "url": "https://swarkentin.github.io/synth-patch-hero/#/",
+      "title": null,
+      "description": "synth patch hero - Game to learn analog synthesis",
+      "summary": "Synth Patch Hero is a web-based game for learning analog synthesis, hosted on GitHub Pages. The page content provided contains only interface controls (such as zoom, snap, and song/keys toggles), so I couldn't confirm specific gameplay or lessons. Visit the page directly to see how the game works.",
+      "domain": "swarkentin.github.io",
+      "source_date": "2026-11-26",
+      "page_title": "Synth Patch Hero",
+      "tags": [
+        "gaming",
+        "music",
+        "tutorial"
+      ],
+      "markdown_path": "culture/synth-patch-hero-1559.md"
+    },
+    {
+      "id": 1558,
+      "url": "https://commandcode.ai/moat",
+      "title": null,
+      "description": "moat - The Costco of AI",
+      "summary": "Command Code's MOAT membership costs $5/month (or $10/month on monthly billing) and gives access to top AI models at wholesale prices, with no 5-hour, weekly, or monthly usage limits. Members benefit from the pooled buying power of the platform's large user base, which yields discounts of roughly 50–70% off list prices on models such as GLM-5.3, DeepSeek V4.1 Flash, and Kimi K3.1 Pro. The membership also includes zero router fees and is pitched as paying for itself quickly, especially for heavy users.",
+      "domain": "commandcode.ai",
+      "source_date": "2026-11-26",
+      "page_title": "MOAT membership - Command Code",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "markdown_path": "technical-topic/moat-membership-command-code-1558.md"
+    },
+    {
+      "id": 1557,
+      "url": "https://iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools",
+      "title": null,
+      "description": "Smart people who give a shit use tools",
+      "summary": "Ian Duncan responds to Justin Michael's essay, which blames recent major outages on leadership replacing skilled engineers with generative AI and argues that AI tools erode the care and ownership that make engineers effective. Duncan agrees that management is often at fault but contends that LLMs amplify whoever uses them: careful engineers can achieve far greater rigor, while careless ones were already shipping poor work before AI. He adds that many current outages stem from decades of accumulated technical debt rather than AI itself.",
+      "domain": "iankduncan.com",
+      "source_date": "2026-11-26",
+      "page_title": "Smart People Who Give a Shit Use Tools - Ian Duncan",
+      "tags": [
+        "llm",
+        "ai",
+        "devops"
+      ],
+      "markdown_path": "technical-topic/smart-people-who-give-a-shit-use-tools-ian-duncan-1557.md"
+    },
+    {
+      "id": 1563,
+      "url": "https://dotat.at/@/2025-05-28-types.html",
+      "title": null,
+      "description": "Type notation history",
+      "summary": "This post explains why big-sigma (Σ) and big-pi (Π) appear in dependent type theory notation, showing that dependent pairs correspond to summations over possible values and dependent functions correspond to products, mirroring how algebraic data types are counted. The author connects these to familiar constructs: a dependent pair like a slice, whose second element's type depends on the first, and a dependent function like an array constructor, whose return type varies with its argument. The post also notes that the terms \"dependent sum\" and \"dependent product\" are confusing given existing programming jargon about sum and product types.",
+      "domain": "dotat.at",
+      "source_date": "2026-11-25",
+      "page_title": "the algebra of dependent types – Tony Finch",
+      "tags": [
+        "mathematics",
+        "tutorial"
+      ],
+      "markdown_path": "science/the-algebra-of-dependent-types-tony-finch-1563.md"
+    },
+    {
+      "id": 1562,
+      "url": "https://buttons.joshwcomeau.com/",
+      "title": null,
+      "description": "Button sounds",
+      "summary": "Button Sounds — tactile SFX for your UI - Button sounds",
+      "domain": "buttons.joshwcomeau.com",
+      "source_date": "2026-11-25",
+      "page_title": "Button Sounds — tactile SFX for your UI",
+      "tags": [
+        "web-dev",
+        "javascript",
+        "music"
+      ],
+      "markdown_path": "technical-topic/button-sounds-tactile-sfx-for-your-ui-1562.md"
+    },
+    {
+      "id": 1573,
+      "url": "https://greydanus.github.io/2026/11/12/pengpt/",
+      "title": null,
+      "description": "PenGPT",
+      "summary": "PenGPT is a small transformer that learns to write handwriting and draw sketches by treating pen strokes as tokens, with a 6M-parameter model that can continue a writer's hand from just a few of their words and a 54M-parameter model that draws from text prompts. The author found that data quality and quantity mattered far more than architecture, tokenizer tweaks, or model size, with the big gains coming from the training data itself. The project shows that a single ordinary transformer can handle both writing and drawing, and it offers a simple recipe for adapting to new handwriting styles without fine-tuning.",
+      "domain": "greydanus.github.io",
+      "source_date": "2026-11-24",
+      "page_title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "markdown_path": "technical-topic/pengpt-a-generative-transformer-for-handwriting-and-sketches-1573.md"
+    },
+    {
+      "id": 1572,
+      "url": "https://en.wikipedia.org/wiki/A_History_of_Western_Philosophy",
+      "title": null,
+      "description": "Bertrand Russell - The history of western philosophy",
+      "summary": "Bertrand Russell's 1945 book surveys Western philosophy from the pre-Socratics to the early twentieth century, with each section preceded by the historical background needed to understand its ideas. Written during the Second World War and drawn from lectures Russell gave in Philadelphia, it became a commercial success and helped secure his financial future, though critics faulted it for overgeneralization, bias, and omissions. Its lively, witty style made it a popular read for general audiences even as academic reviewers questioned its accuracy.",
+      "domain": "en.wikipedia.org",
+      "source_date": "2026-11-24",
+      "page_title": "A History of Western Philosophy - Wikipedia",
+      "tags": [
+        "nonfiction-book"
+      ],
+      "markdown_path": "culture/a-history-of-western-philosophy-wikipedia-1572.md"
+    },
+    {
+      "id": 1571,
+      "url": "https://www.goodreads.com/en/book/show/245645193-the-agi-chronicles",
+      "title": null,
+      "description": "Kevin Roose, The AGI Chronicles",
+      "summary": "The AGI Chronicles: The Inside Story of the Race to Create an Artificial Superintelligence by Kevin Roose | Goodreads - Kevin Roose, The AGI Chronicles",
+      "domain": "www.goodreads.com",
+      "source_date": "2026-11-24",
+      "page_title": "The AGI Chronicles: The Inside Story of the Race to Create an Artificial Superintelligence by Kevin Roose | Goodreads",
+      "tags": [
+        "nonfiction-book",
+        "ai"
+      ],
+      "markdown_path": "culture/the-agi-chronicles-the-inside-story-of-the-race-to-create-1571.md"
+    },
+    {
+      "id": 1570,
+      "url": "https://share.snipd.com/episode/5e965039-7b25-432c-b1ab-fb5f8c29bb39",
+      "title": null,
+      "description": "Dwarkesh Podcast, “Grant Sanderson – AI and the Future of Math”",
+      "summary": "Grant Sanderson, creator of 3Blue1Brown, discusses how AI is advancing rapidly in mathematics, with progress that is highly uneven, excelling at geometry and brute-force tasks but struggling with playful combinatorics. He explores whether AI can crack deep problems like the Riemann hypothesis, how cross-field connections drive breakthroughs, and the difference between proofs and genuine human understanding. The conversation also covers how automation may reshape mathematical work and offers advice for students in AI-transformed fields.",
+      "domain": "share.snipd.com",
+      "source_date": "2026-11-24",
+      "page_title": "Grant Sanderson – AI and the future of math",
+      "tags": [
+        "podcast",
+        "ai",
+        "mathematics"
+      ],
+      "markdown_path": "culture/grant-sanderson-ai-and-the-future-of-math-1570.md"
+    },
+    {
+      "id": 1569,
+      "url": "https://share.snipd.com/episode/ed5a3f69-a733-4926-8775-0694ce210db8",
+      "title": null,
+      "description": "Dwarkesh Podcast, “The Avalanche That Hit Math Is Coming for AI Development”",
+      "summary": "The Dwarkesh Podcast episode argues that superintelligence may arrive much sooner than expected because AI is already accelerating its own research, with Anthropic reporting that Claude performs 26% of its R&D work, up from under 1% in February. It points to the rapid jump in AI math ability, from unreliable arithmetic in 2023 to solving open problems, as evidence that capability gains can come suddenly. The discussion also covers automated research swarms, recursive self-improvement, synthetic training data, and the bottlenecks that could slow an intelligence explosion.",
+      "domain": "share.snipd.com",
+      "source_date": "2026-11-24",
+      "page_title": "The avalanche that hit math is coming for AI development",
+      "tags": [
+        "podcast",
+        "ai",
+        "llm",
+        "mathematics"
+      ],
+      "markdown_path": "culture/the-avalanche-that-hit-math-is-coming-for-ai-development-1569.md"
+    },
+    {
+      "id": 1568,
+      "url": "https://www.youtube.com/watch?v=qbsb9DpdZ6s",
+      "title": null,
+      "description": "3Blue1Brown on Compression",
+      "summary": "The page is a YouTube video, part 3 of a \"Compression is Intelligence\" series from 3Blue1Brown, titled \"This algorithm changed how I think about compression.\" The scraped content contains only YouTube's footer links, so I can't tell which algorithm it covers or what its key takeaways are. The title suggests the video explores how a compression algorithm reshapes ideas about compression and its link to intelligence.",
+      "domain": "www.youtube.com",
+      "source_date": "2026-11-24",
+      "page_title": "This algorithm changed how I think about compression | Compression is Intelligence, part 3 - YouTube",
+      "tags": [
+        "video",
+        "ai",
+        "mathematics"
+      ],
+      "markdown_path": "culture/this-algorithm-changed-how-i-think-about-compression-1568.md"
+    },
+    {
+      "id": 1567,
+      "url": "https://www.3blue1brown.com",
+      "title": null,
+      "description": "3Blue1Brown",
+      "summary": "3Blue1Brown is a math education channel offering visual, in-depth video lessons across topics including linear algebra, calculus, neural networks, differential equations, physics, and topology. Supporters on Patreon get early access to new videos and perks like store discounts, and the site also features a virtual career fair connecting viewers with hiring partners and a conversational mathematics podcast.",
+      "domain": "www.3blue1brown.com",
+      "source_date": "2026-11-24",
+      "page_title": "3Blue1Brown",
+      "tags": [
+        "mathematics",
+        "video",
+        "tutorial",
+        "physics",
+        "podcast"
+      ],
+      "markdown_path": "science/3blue1brown-1567.md"
+    },
+    {
+      "id": 1566,
+      "url": "https://github.com/CeleritasCelery/rune",
+      "title": null,
+      "description": "Rune- A Rust VM for Emacs",
+      "summary": "Rune is an experimental Emacs core written in Rust, aiming to bring multi-threaded Elisp, bug-compatibility with existing Emacs Lisp packages, and performance gains such as faster GC, regex, and JSON by leveraging the Rust ecosystem. The project is at an early stage, currently focused on building a minimal editor MVP with basic elisp runtime, editing functions, and a simple GUI. It is developed by loading new Elisp files and implementing the primitive functions they need using a `defun` macro.",
+      "domain": "github.com",
+      "source_date": "2026-11-24",
+      "page_title": "GitHub - CeleritasCelery/rune: Rust VM for Emacs · GitHub",
+      "tags": [
+        "rust",
+        "github-repo",
+        "lisp",
+        "emulator"
+      ],
+      "markdown_path": "programming-language/github-celeritascelery-rune-rust-vm-for-emacs-github-1566.md"
+    },
+    {
+      "id": 1565,
+      "url": "https://www.bored.com/",
+      "title": null,
+      "description": "bored.com - Interesting websites to explore",
+      "summary": "Bored.com is a directory of fun, offbeat websites and browser games, organized into categories such as mini games, quizzes, mind readers, idle clickers, trivia, and retro web. Its standout feature is \"The arcade,\" a collection of 183 free games the site made itself, with quick rounds, daily puzzles, and no sign-up required. Overall, it's a go-to place for quick, low-effort entertainment when you want something to do.",
+      "domain": "www.bored.com",
+      "source_date": "2026-11-24",
+      "page_title": "Bored.com: fun, interesting & cool websites to explore when bored",
+      "tags": [
+        "gaming"
+      ],
+      "markdown_path": "culture/bored-com-fun-interesting-cool-websites-to-explore-when-1565.md"
+    },
+    {
+      "id": 1564,
+      "url": "https://fzakaria.com/2026/11/23/2035-came-early",
+      "title": null,
+      "description": "2035 came early",
+      "summary": "Farid Zakaria describes how trynix.dev, a browser-based Nix environment, now boots GUI programs thanks to unkernel, a Linux kernel compiled to WebAssembly that runs the kernel and system components at wasm speed. This makes Wayland desktops, GL graphics, audio, networking, and even Firefox running inside a Firefox tab possible directly in the browser, with reported speedups of 2x to 32x over qemu-wasm. He frames this as an early arrival of the future Gary Bernhardt satirized in \"The Birth & Death of JavaScript,\" where the browser effectively becomes the operating system.",
+      "domain": "fzakaria.com",
+      "source_date": "2026-11-24",
+      "page_title": "2035 came early | Farid Zakaria’s Blog",
+      "tags": [
+        "nix",
+        "emulator",
+        "web-dev"
+      ],
+      "markdown_path": "programming-language/2035-came-early-farid-zakaria-s-blog-1564.md"
+    },
     {
       "id": 1506,
       "url": "https://www.ias.edu/sites/default/files/library/UsefulnessHarpers.pdf",
@@ -23807,52 +24752,57 @@
     {
       "name": "tutorial",
       "category": "technical_topic",
-      "count": 434
+      "count": 446
     },
     {
       "name": "ai",
       "category": "technical_topic",
-      "count": 374
+      "count": 400
     },
     {
       "name": "github-repo",
       "category": "technical_topic",
-      "count": 306
+      "count": 313
     },
     {
       "name": "academic-paper",
       "category": "technical_topic",
-      "count": 287
+      "count": 293
     },
     {
       "name": "llm",
       "category": "technical_topic",
-      "count": 275
-    },
-    {
-      "name": "cli-tool",
-      "category": "technical_topic",
-      "count": 236
+      "count": 291
     },
     {
       "name": "web-dev",
       "category": "technical_topic",
-      "count": 235
+      "count": 242
     },
     {
       "name": "video",
       "category": "culture",
-      "count": 235
+      "count": 242
+    },
+    {
+      "name": "cli-tool",
+      "category": "technical_topic",
+      "count": 241
     },
     {
       "name": "music",
       "category": "culture",
-      "count": 151
+      "count": 161
     },
     {
       "name": "news",
       "category": "culture",
-      "count": 148
+      "count": 150
+    },
+    {
+      "name": "devops",
+      "category": "technical_topic",
+      "count": 149
     },
     {
       "name": "python",
@@ -23860,39 +24810,39 @@
       "count": 145
     },
     {
-      "name": "devops",
-      "category": "technical_topic",
-      "count": 144
+      "name": "nonfiction-book",
+      "category": "culture",
+      "count": 132
     },
     {
       "name": "compilers",
       "category": "technical_topic",
-      "count": 129
-    },
-    {
-      "name": "nonfiction-book",
-      "category": "culture",
-      "count": 126
+      "count": 131
     },
     {
       "name": "social-media",
       "category": "culture",
-      "count": 104
+      "count": 105
     },
     {
       "name": "security",
       "category": "technical_topic",
-      "count": 76
+      "count": 80
     },
     {
       "name": "database",
       "category": "technical_topic",
-      "count": 69
+      "count": 70
     },
     {
       "name": "distributed-systems",
       "category": "technical_topic",
-      "count": 53
+      "count": 54
+    },
+    {
+      "name": "rust",
+      "category": "programming_language",
+      "count": 45
     },
     {
       "name": "politics",
@@ -23900,49 +24850,49 @@
       "count": 45
     },
     {
+      "name": "lisp",
+      "category": "programming_language",
+      "count": 45
+    },
+    {
       "name": "physics",
       "category": "science",
-      "count": 44
+      "count": 45
     },
     {
       "name": "biology",
       "category": "science",
-      "count": 44
+      "count": 45
     },
     {
       "name": "c",
       "category": "programming_language",
-      "count": 42
-    },
-    {
-      "name": "rust",
-      "category": "programming_language",
-      "count": 40
-    },
-    {
-      "name": "lisp",
-      "category": "programming_language",
-      "count": 39
+      "count": 44
     },
     {
       "name": "mathematics",
       "category": "science",
-      "count": 32
-    },
-    {
-      "name": "javascript",
-      "category": "programming_language",
-      "count": 28
+      "count": 42
     },
     {
       "name": "emulator",
       "category": "technical_topic",
-      "count": 24
+      "count": 30
+    },
+    {
+      "name": "javascript",
+      "category": "programming_language",
+      "count": 30
     },
     {
       "name": "scheme",
       "category": "programming_language",
-      "count": 22
+      "count": 24
+    },
+    {
+      "name": "gaming",
+      "category": "culture",
+      "count": 24
     },
     {
       "name": "common-lisp",
@@ -23950,17 +24900,12 @@
       "count": 21
     },
     {
-      "name": "gaming",
-      "category": "culture",
+      "name": "clojure",
+      "category": "programming_language",
       "count": 19
     },
     {
       "name": "typescript",
-      "category": "programming_language",
-      "count": 18
-    },
-    {
-      "name": "clojure",
       "category": "programming_language",
       "count": 18
     },
@@ -23980,6 +24925,11 @@
       "count": 15
     },
     {
+      "name": "podcast",
+      "category": "culture",
+      "count": 14
+    },
+    {
       "name": "haskell",
       "category": "programming_language",
       "count": 14
@@ -23992,17 +24942,12 @@
     {
       "name": "psychology",
       "category": "science",
-      "count": 12
-    },
-    {
-      "name": "podcast",
-      "category": "culture",
-      "count": 11
+      "count": 13
     },
     {
       "name": "fiction-book",
       "category": "culture",
-      "count": 10
+      "count": 11
     },
     {
       "name": "go",
@@ -24045,14 +24990,14 @@
       "count": 4
     },
     {
-      "name": "chemistry",
-      "category": "science",
+      "name": "nix",
+      "category": "programming_language",
       "count": 3
     },
     {
-      "name": "nix",
-      "category": "programming_language",
-      "count": 2
+      "name": "chemistry",
+      "category": "science",
+      "count": 3
     },
     {
       "name": "gardening",
@@ -24073,7 +25018,7 @@
   "all_domains": [
     {
       "domain": "github.com",
-      "count": 175
+      "count": 178
     },
     {
       "domain": "www.threads.net",
@@ -24081,7 +25026,7 @@
     },
     {
       "domain": "www.youtube.com",
-      "count": 36
+      "count": 41
     },
     {
       "domain": "www.nytimes.com",
@@ -24089,11 +25034,11 @@
     },
     {
       "domain": "simonwillison.net",
-      "count": 29
+      "count": 30
     },
     {
       "domain": "arxiv.org",
-      "count": 21
+      "count": 23
     },
     {
       "domain": "www.threads.com",
@@ -24104,19 +25049,19 @@
       "count": 18
     },
     {
-      "domain": "www.quantamagazine.org",
+      "domain": "en.wikipedia.org",
       "count": 11
     },
     {
       "domain": "news.ycombinator.com",
-      "count": 10
+      "count": 11
+    },
+    {
+      "domain": "www.quantamagazine.org",
+      "count": 11
     },
     {
       "domain": "bsky.app",
-      "count": 9
-    },
-    {
-      "domain": "en.wikipedia.org",
       "count": 9
     },
     {
@@ -24140,7 +25085,15 @@
       "count": 7
     },
     {
+      "domain": "blog.google",
+      "count": 6
+    },
+    {
       "domain": "cooking.nytimes.com",
+      "count": 6
+    },
+    {
+      "domain": "dl.acm.org",
       "count": 6
     },
     {
@@ -24152,19 +25105,11 @@
       "count": 6
     },
     {
-      "domain": "dl.acm.org",
-      "count": 5
-    },
-    {
       "domain": "lcamtuf.substack.com",
       "count": 5
     },
     {
       "domain": "blog.djhaskin.com",
-      "count": 4
-    },
-    {
-      "domain": "blog.google",
       "count": 4
     },
     {
@@ -24200,6 +25145,10 @@
       "count": 3
     },
     {
+      "domain": "gist.github.com",
+      "count": 3
+    },
+    {
       "domain": "lucumr.pocoo.org",
       "count": 3
     },
@@ -24217,6 +25166,10 @@
     },
     {
       "domain": "paulgraham.com",
+      "count": 3
+    },
+    {
+      "domain": "share.snipd.com",
       "count": 3
     },
     {
@@ -24312,11 +25265,11 @@
       "count": 2
     },
     {
-      "domain": "ghostty.org",
+      "domain": "generativehistory.substack.com",
       "count": 2
     },
     {
-      "domain": "gist.github.com",
+      "domain": "ghostty.org",
       "count": 2
     },
     {
@@ -24372,6 +25325,10 @@
       "count": 2
     },
     {
+      "domain": "research.google",
+      "count": 2
+    },
+    {
       "domain": "resobscura.substack.com",
       "count": 2
     },
@@ -24412,6 +25369,10 @@
       "count": 2
     },
     {
+      "domain": "www.goodreads.com",
+      "count": 2
+    },
+    {
       "domain": "www.instagram.com",
       "count": 2
     },
@@ -24445,6 +25406,10 @@
     },
     {
       "domain": "www.stephendiehl.com",
+      "count": 2
+    },
+    {
+      "domain": "www.superlogical.com",
       "count": 2
     },
     {
@@ -24509,6 +25474,10 @@
     },
     {
       "domain": "ada-lang.io",
+      "count": 1
+    },
+    {
+      "domain": "adam.ci",
       "count": 1
     },
     {
@@ -24592,6 +25561,10 @@
       "count": 1
     },
     {
+      "domain": "aphyr.com",
+      "count": 1
+    },
+    {
       "domain": "apnews.com",
       "count": 1
     },
@@ -24605,6 +25578,10 @@
     },
     {
       "domain": "archive.ph",
+      "count": 1
+    },
+    {
+      "domain": "archive95.net",
       "count": 1
     },
     {
@@ -24884,6 +25861,10 @@
       "count": 1
     },
     {
+      "domain": "buttons.joshwcomeau.com",
+      "count": 1
+    },
+    {
       "domain": "bwbensonjr.github.io",
       "count": 1
     },
@@ -24956,6 +25937,10 @@
       "count": 1
     },
     {
+      "domain": "chess-visualization.joshuadam.com",
+      "count": 1
+    },
+    {
       "domain": "chriskw.xyz",
       "count": 1
     },
@@ -24973,6 +25958,10 @@
     },
     {
       "domain": "clavier36.com",
+      "count": 1
+    },
+    {
+      "domain": "cleanyour.tv",
       "count": 1
     },
     {
@@ -25009,6 +25998,10 @@
     },
     {
       "domain": "coe.psu.ac.th",
+      "count": 1
+    },
+    {
+      "domain": "commandcode.ai",
       "count": 1
     },
     {
@@ -25100,6 +26093,10 @@
       "count": 1
     },
     {
+      "domain": "cyrusjavan.com",
+      "count": 1
+    },
+    {
       "domain": "d2lang.com",
       "count": 1
     },
@@ -25176,6 +26173,10 @@
       "count": 1
     },
     {
+      "domain": "devicedaw.github.io",
+      "count": 1
+    },
+    {
       "domain": "diagrams.mingrammer.com",
       "count": 1
     },
@@ -25229,6 +26230,10 @@
     },
     {
       "domain": "docs.snowflake.com",
+      "count": 1
+    },
+    {
+      "domain": "dotat.at",
       "count": 1
     },
     {
@@ -25436,6 +26441,10 @@
       "count": 1
     },
     {
+      "domain": "fzakaria.com",
+      "count": 1
+    },
+    {
       "domain": "gazs.github.io",
       "count": 1
     },
@@ -25448,15 +26457,15 @@
       "count": 1
     },
     {
-      "domain": "generativehistory.substack.com",
-      "count": 1
-    },
-    {
       "domain": "geometrycode.com",
       "count": 1
     },
     {
       "domain": "georgeguimaraes.com",
+      "count": 1
+    },
+    {
+      "domain": "get-aksh.com",
       "count": 1
     },
     {
@@ -25512,7 +26521,15 @@
       "count": 1
     },
     {
+      "domain": "greydanus.github.io",
+      "count": 1
+    },
+    {
       "domain": "groups.csail.mit.edu",
+      "count": 1
+    },
+    {
+      "domain": "guitarist.tools",
       "count": 1
     },
     {
@@ -25525,6 +26542,10 @@
     },
     {
       "domain": "harper.blog",
+      "count": 1
+    },
+    {
+      "domain": "hatchery.build",
       "count": 1
     },
     {
@@ -25585,6 +26606,10 @@
     },
     {
       "domain": "hugovk.dev",
+      "count": 1
+    },
+    {
+      "domain": "iankduncan.com",
       "count": 1
     },
     {
@@ -25689,6 +26714,10 @@
     },
     {
       "domain": "jolt-lang.github.io",
+      "count": 1
+    },
+    {
+      "domain": "jonathannen.com",
       "count": 1
     },
     {
@@ -25797,6 +26826,10 @@
     },
     {
       "domain": "lean-lang.org",
+      "count": 1
+    },
+    {
+      "domain": "leancrew.com",
       "count": 1
     },
     {
@@ -26096,6 +27129,10 @@
       "count": 1
     },
     {
+      "domain": "news.cornell.edu",
+      "count": 1
+    },
+    {
       "domain": "news.harvard.edu",
       "count": 1
     },
@@ -26161,6 +27198,10 @@
     },
     {
       "domain": "odd-lots-books.netlify.app",
+      "count": 1
+    },
+    {
+      "domain": "ollyconn.com",
       "count": 1
     },
     {
@@ -26368,6 +27409,10 @@
       "count": 1
     },
     {
+      "domain": "portablemarkdown.com",
+      "count": 1
+    },
+    {
       "domain": "postalpro.usps.com",
       "count": 1
     },
@@ -26468,10 +27513,6 @@
       "count": 1
     },
     {
-      "domain": "research.google",
-      "count": 1
-    },
-    {
       "domain": "retrogamecoders.com",
       "count": 1
     },
@@ -26532,6 +27573,10 @@
       "count": 1
     },
     {
+      "domain": "sessiongraph.ai",
+      "count": 1
+    },
+    {
       "domain": "sethmlarson.dev",
       "count": 1
     },
@@ -26545,10 +27590,6 @@
     },
     {
       "domain": "share.google",
-      "count": 1
-    },
-    {
-      "domain": "share.snipd.com",
       "count": 1
     },
     {
@@ -26660,6 +27701,10 @@
       "count": 1
     },
     {
+      "domain": "stass.github.io",
+      "count": 1
+    },
+    {
       "domain": "steipete.me",
       "count": 1
     },
@@ -26700,6 +27745,10 @@
       "count": 1
     },
     {
+      "domain": "swarkentin.github.io",
+      "count": 1
+    },
+    {
       "domain": "t0mpr1c3.github.io",
       "count": 1
     },
@@ -26733,6 +27782,10 @@
     },
     {
       "domain": "tgvaughan.github.io",
+      "count": 1
+    },
+    {
+      "domain": "thanosapollo.org",
       "count": 1
     },
     {
@@ -26784,6 +27837,10 @@
       "count": 1
     },
     {
+      "domain": "today.ucsd.edu",
+      "count": 1
+    },
+    {
       "domain": "tombedor.dev",
       "count": 1
     },
@@ -26824,6 +27881,10 @@
       "count": 1
     },
     {
+      "domain": "unya.github.io",
+      "count": 1
+    },
+    {
       "domain": "urtext.co",
       "count": 1
     },
@@ -26861,6 +27922,10 @@
     },
     {
       "domain": "virtualosmuseum.org",
+      "count": 1
+    },
+    {
+      "domain": "viva.pressbooks.pub",
       "count": 1
     },
     {
@@ -26956,7 +28021,15 @@
       "count": 1
     },
     {
+      "domain": "www-cs-faculty.stanford.edu",
+      "count": 1
+    },
+    {
       "domain": "www.0xkato.xyz",
+      "count": 1
+    },
+    {
+      "domain": "www.3blue1brown.com",
       "count": 1
     },
     {
@@ -27017,6 +28090,10 @@
     },
     {
       "domain": "www.bigbookofr.com",
+      "count": 1
+    },
+    {
+      "domain": "www.bored.com",
       "count": 1
     },
     {
@@ -27164,15 +28241,19 @@
       "count": 1
     },
     {
-      "domain": "www.goodreads.com",
-      "count": 1
-    },
-    {
       "domain": "www.greybeam.ai",
       "count": 1
     },
     {
+      "domain": "www.guitarworld.com",
+      "count": 1
+    },
+    {
       "domain": "www.hacktivate.app",
+      "count": 1
+    },
+    {
+      "domain": "www.hashbangcode.com",
       "count": 1
     },
     {
@@ -27232,6 +28313,10 @@
       "count": 1
     },
     {
+      "domain": "www.incompleteideas.net",
+      "count": 1
+    },
+    {
       "domain": "www.ioccc.org",
       "count": 1
     },
@@ -27245,6 +28330,10 @@
     },
     {
       "domain": "www.john-rush.com",
+      "count": 1
+    },
+    {
+      "domain": "www.johngustafson.net",
       "count": 1
     },
     {
@@ -27500,10 +28589,6 @@
       "count": 1
     },
     {
-      "domain": "www.superlogical.com",
-      "count": 1
-    },
-    {
       "domain": "www.susanrigetti.com",
       "count": 1
     },
@@ -27545,6 +28630,10 @@
     },
     {
       "domain": "www.threads.nfet",
+      "count": 1
+    },
+    {
+      "domain": "www.timdbg.com",
       "count": 1
     },
     {
